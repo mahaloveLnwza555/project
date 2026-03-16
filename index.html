@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Hub - เว็บไซต์ภาพยนตร์การ์ตูน</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="image/new_logo_spu01.png" alt="Anime Hub Logo" class="d-inline-block align-text-top logo-image">
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">ภาพยนตร์</a>
+                    <ul class="dropdown-menu dropdown-menu-dark">
+                        <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal1">Demon Slayer</a></li>
+                        <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal2">Spirited Away</a></li>
+                        <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal3">Your Name</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link text-white" href="#about">เกี่ยวกับเรา</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#contact">ติดต่อเรา</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">ภาพยนตร์</a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal1">Demon Slayer</a></li>
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal2">Spirited Away</a></li>
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal3">Your Name</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#about">เกี่ยวกับเรา</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner d-flex align-items-center justify-content-center">
+        <div class="banner-overlay text-center text-white p-3">
+            <h1 class="display-3 fw-bold">สัมผัสโลกของการ์ตูนสุดมันส์</h1>
+            <p class="fs-4">พบกับอนิเมะระดับตำนานที่คุณไม่ควรพลาด</p>
+        </div>
+    </header>
+
+    <section class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="text-white mb-4 border-start border-danger border-4 ps-3">รายการยอดนิยม</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 bg-secondary-subtle border-0">
+                        <img src="image/images.jpg" class="card-img-top" alt="Demon Slayer">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Demon Slayer</h5>
+                            <button class="btn btn-danger w-100 mt-2" data-bs-toggle="modal" data-bs-target="#modal1">ดูรายละเอียด</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 bg-secondary-subtle border-0">
+                        <img src="https://images.unsplash.com/photo-1601850494422-3cf14624b0b3?q=80&w=500" class="card-img-top" alt="Spirited Away">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Spirited Away</h5>
+                            <button class="btn btn-danger w-100 mt-2" data-bs-toggle="modal" data-bs-target="#modal2">ดูรายละเอียด</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 bg-secondary-subtle border-0">
+                        <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?q=80&w=500" class="card-img-top" alt="Your Name">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Your Name</h5>
+                            <button class="btn btn-danger w-100 mt-2" data-bs-toggle="modal" data-bs-target="#modal3">ดูรายละเอียด</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-white text-center">
+        <div class="container">
+            <h2 class="fw-bold">เกี่ยวกับเรา</h2>
+            <p class="lead mt-3 text-muted">เราคือแพลตฟอร์มรวบรวมอนิเมะลิขสิทธิ์แท้ เพื่อแฟนการ์ตูนในประเทศไทย</p>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 border p-4 rounded-4 bg-white shadow-sm">
+                    <h3 class="text-center mb-4 fw-bold">ติดต่อเรา</h3>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label text-muted">ชื่อ-นามสกุล</label>
+                            <input type="text" class="form-control" placeholder="ชื่อของคุณ">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-muted">อีเมล</label>
+                            <input type="email" class="form-control" placeholder="name@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-muted">ข้อความ</label>
+                            <textarea class="form-control" rows="3"></textarea>
+                        </div>
+                        <button type="button" class="btn btn-success w-100 py-2">ส่งข้อความ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 bg-black text-white text-center">
+        <div class="container">
+            <p class="mb-3">© 2026 Movie By [68029125]</p>
+            <div class="d-flex justify-content-center gap-3 fs-3">
+                <a href="#" class="text-primary"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-danger"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-success"><i class="fab fa-line"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title fw-bold">Demon Slayer: Mugen Train</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-5 mb-3 mb-md-0">
+                            <img src="https://images.unsplash.com/photo-1612178537253-bccd437b730e?q=80&w=500" class="img-fluid rounded-3 shadow" alt="Movie">
+                        </div>
+                        <div class="col-md-7">
+                            <p><strong>ผู้กำกับ:</strong> Haruo Sotozaki</p>
+                            <p><strong>นักแสดงนำ:</strong> Natsuki Hanae, Akari Kito</p>
+                            <hr>
+                            <h6><strong>เนื้อเรื่องย่อ:</strong></h6>
+                            <p class="text-muted">ทันจิโร่และพวกพ้องออกเดินทางปฏิบัติภารกิจใหม่บนรถไฟนิรันดร์ เพื่อเผชิญหน้ากับอสูรข้างแรมที่แข็งแกร่งที่สุด</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
